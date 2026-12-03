@@ -23,7 +23,7 @@ Investigate security events and document findings.
 ## Project Progress
 - [x] Setup home lab
 - [x] Install Elastic search and verify its installation
-- [ ] Install Kibana.
+- [x] Install Kibana.
 - [ ] Configure Windows endpoint logging.
 - [ ] Install and configure Sysmon.
 - [ ] Configure Elastic Agent.
