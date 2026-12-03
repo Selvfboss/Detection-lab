@@ -35,3 +35,7 @@ This allowed the Kibana web interface to be accessed from the Windows VM through
 ## Elasticsearch Connection and Security
 
 Kibana was configured to communicate with Elasticsearch over HTTPS. The Elasticsearch HTTP CA certificate (http_ca.crt) was copied into Kibana's configuration directory, with appropriate permissions granted to the Kibana service account. This enabled Kibana to verify Elasticsearch's HTTPS certificate.
+
+## Verification
+Successfully accessed the Kibana web interface from the Windows VM and logged in.
+<img width="1916" height="920" alt="kibana welcome" src="https://github.com/user-attachments/assets/b32db9f1-160e-46da-acd8-71052d12fc36" />
