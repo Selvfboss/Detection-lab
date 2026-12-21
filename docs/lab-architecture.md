@@ -27,6 +27,13 @@ Used two network interfaces in the home lab. Why?
 - NAT: Provides internet connectivity to the virtual machines.
 - Host-only: Allows communication between the Ubuntu (192.168.44.128)  and Windows (192.168.44.131) virtual machines.
 
+### Ubuntu Network configuration
+<img width="737" height="486" alt="ubuntu ip config" src="https://github.com/user-attachments/assets/ff873faf-c8ca-437b-8865-15dbe5ae07e5" />
+
+ ### Windows Network Configuration
+<img width="1245" height="752" alt="windows ip config" src="https://github.com/user-attachments/assets/a3f3e471-bb5e-47d5-ae12-6576521aede0" />
+
+
 ### Section 4: Data Flow
 - Windows generates system activity.
 - Sysmon/ Windows Event Log records relevant activity.
