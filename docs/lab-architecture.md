@@ -35,7 +35,9 @@ Used two network interfaces in the home lab. Why?
 - Splunk indexes and makes the events searchable.
 - Detection rules analyse the collected data.
 
+### Section 5: Diagram depicting the lab architecture
+<img width="1558" height="254" alt="vms drawio (3)" src="https://github.com/user-attachments/assets/1f9d3697-c063-4bfe-8f89-10a0ed6b83c7" />
 
-<img width="1558" height="254" alt="vms drawio" src="https://github.com/user-attachments/assets/1c9c72d2-49c2-486a-a333-10f56ba1eb8d" />
+
 
    
