@@ -1,1 +1,40 @@
+### Section 1: Architecture Overview
 
+- Ubuntu Server hosts Splunk Enterprise.
+- Windows 11 acts as the monitored endpoint.
+- Sysmon generates detailed endpoint telemetry based on config file.
+- Splunk Universal Forwarder collects and forwards logs to Splunk.
+- VirtualBox provides the virtualization environment which serves as our home lab.
+
+NB: **Sysmon and Universal Forwarder are separate components. Sysmon generates telemetry and the forwarder transports it.**
+
+
+### Section 2: Infrastructure
+
+| Component                               | Specifications        |
+|-----------------------------------------------|----------------------------|
+| Hypervisor        | VMware Workstation
+| SIEM Server  | Ubuntu Server 26.04.1 LTS
+| SIEM Platform     | Splunk Enterprise
+| Endpoint  | Windows 11
+| Endpoint Monitoring                | Sysmon, Windows Event Log
+| Log Forwarding/ Detection | Splunk Universal Forwarder / SPL (Search Processing Language)
+
+
+### Section 3: Network architecture
+
+Used two network interfaces in the home lab. Why?
+- NAT: Provides internet connectivity to the virtual machines.
+- Host-only: Allows communication between the Ubuntu (192.168.44.128)  and Windows (192.168.44.131) virtual machines.
+
+### Section 4: Data Flow
+- Windows generates system activity.
+- Sysmon/ Windows Event Log records relevant activity.
+- Splunk Universal Forwarder collects the configured event logs.
+- Forwarder sends the logs to Ubuntu.
+- Splunk indexes and makes the events searchable.
+- Detection rules analyse the collected data.
+
+
+
+   
