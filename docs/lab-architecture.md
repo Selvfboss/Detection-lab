@@ -36,5 +36,6 @@ Used two network interfaces in the home lab. Why?
 - Detection rules analyse the collected data.
 
 
+<img width="1558" height="254" alt="vms drawio" src="https://github.com/user-attachments/assets/1c9c72d2-49c2-486a-a333-10f56ba1eb8d" />
 
    
