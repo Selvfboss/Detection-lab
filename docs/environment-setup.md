@@ -10,7 +10,7 @@ It covers the deployment of Splunk Enterprise on the Ubuntu Server and the confi
 
 Splunk Enterprise was installed on the Ubuntu Server to serve as the centralized platform for security event collection, indexing, searching and analysis.
 
-**Verfication :**
+**Verfication :** [splunk-version](https://github.com/user-attachments/assets/74bd096f-3587-437f-87ed-42853eab8d3d)
 
 
 ### 2.3 Splunk Web Interface Access
