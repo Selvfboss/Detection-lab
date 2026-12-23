@@ -9,3 +9,6 @@
 ### Specification for Ubuntu VM
 <img width="1607" height="852" alt="image" src="https://github.com/user-attachments/assets/1c7cffeb-5cd0-4f0c-a366-b85457e7d0e8" />
 
+### Splunk version 
+<img width="557" height="115" alt="splunk-version" src="https://github.com/user-attachments/assets/74bd096f-3587-437f-87ed-42853eab8d3d" />
+
