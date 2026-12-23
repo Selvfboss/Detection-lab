@@ -14,3 +14,12 @@
 
 ### Splunk Status
 <img width="597" height="77" alt="splunk-status" src="https://github.com/user-attachments/assets/7041f197-94d2-4378-bed9-1c5682e40476" />
+
+### Sysmon Status
+<img width="692" height="100" alt="sysmon status" src="https://github.com/user-attachments/assets/58934a49-e4ef-4de2-9f7c-12fbaa80671e" />
+
+### Monitoring scope
+<img width="487" height="656" alt="monitoring scope" src="https://github.com/user-attachments/assets/551f2831-e923-48c6-a34b-bb8c29514f7b" />
+<img width="782" height="687" alt="sysmon coverage" src="https://github.com/user-attachments/assets/a0ff5552-c2f0-43e6-a549-7d55d68a8555" />
+
+
