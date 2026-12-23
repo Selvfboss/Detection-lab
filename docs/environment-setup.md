@@ -65,7 +65,12 @@ The configuration covers the following security-relevant activities and more.
 - Configuration Monitoring: Changes to the active Sysmon configuration.
 
 
-**Verification : As shown by the screenshots below, sysmon is operational and various system events were captured by sysmon with the ids indicating the different events**
+**Verification : As shown by the screenshots below** 
+
+- sysmon is operational 
+https://github.com/user-attachments/assets/58934a49-e4ef-4de2-9f7c-12fbaa80671e
+
+- Monitoring scope
 
 
 
