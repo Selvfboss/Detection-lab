@@ -12,7 +12,10 @@ Splunk Enterprise was installed on the Ubuntu Server to serve as the centralized
 
 **Verfication :** [splunk-version](https://github.com/user-attachments/assets/74bd096f-3587-437f-87ed-42853eab8d3d)
 
+### 2.2 Splunk Service Verfication
+The Splunk service was checked on the ubuntu server to confirm that it was running successfully before access on the windows vm.
 
+**Verfication :** [splunk status]
 ### 2.3 Splunk Web Interface Access
 Following the installation of Splunk Enterprise on the Ubuntu Server, the Splunk Web Interface was accessed from the Windows 11 virtual machine.
 
