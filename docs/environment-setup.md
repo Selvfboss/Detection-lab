@@ -10,4 +10,5 @@ This verified that the Splunk web service was reachable over the configured virt
 - Access Method: Web Browser
 - URL: http://192.168.44.128:8000
 
-**Proff**
+**Proof :**
+[splunk web-interface](https://github.com/user-attachments/assets/b6aabdcf-bd69-474c-8cab-97784b82db60)
