@@ -1,3 +1,18 @@
+### 1. Introduction
+This document outlines the installation and configuration of the software components used in the SOC Detection Engineering Lab.
+It covers the deployment of Splunk Enterprise on the Ubuntu Server and the configuration of endpoint monitoring and log forwarding on the Windows machine.
+
+
+
+## Splunk Enterprise Installation
+
+### 2.1 Installation Overview
+
+Splunk Enterprise was installed on the Ubuntu Server to serve as the centralized platform for security event collection, indexing, searching and analysis.
+
+**Verfication :**
+
+
 ### 2.3 Splunk Web Interface Access
 Following the installation of Splunk Enterprise on the Ubuntu Server, the Splunk Web Interface was accessed from the Windows 11 virtual machine.
 
