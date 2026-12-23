@@ -68,9 +68,12 @@ The configuration covers the following security-relevant activities and more.
 **Verification : As shown by the screenshots below** 
 
 - sysmon is operational 
-https://github.com/user-attachments/assets/58934a49-e4ef-4de2-9f7c-12fbaa80671e
+[Sysmon status verification](https://github.com/user-attachments/assets/58934a49-e4ef-4de2-9f7c-12fbaa80671e)
 
 - Monitoring scope
+[Scope](https://github.com/user-attachments/assets/551f2831-e923-48c6-a34b-bb8c29514f7b)
+
+<img width="1372" height="457" alt="image" src="https://github.com/user-attachments/assets/c399f636-a392-4d53-a1ed-f73a74c5c16e" />
 
 
 
