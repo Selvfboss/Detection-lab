@@ -12,3 +12,5 @@
 ### Splunk version 
 <img width="557" height="115" alt="splunk-version" src="https://github.com/user-attachments/assets/74bd096f-3587-437f-87ed-42853eab8d3d" />
 
+### Splunk Status
+<img width="597" height="77" alt="splunk-status" src="https://github.com/user-attachments/assets/7041f197-94d2-4378-bed9-1c5682e40476" />
