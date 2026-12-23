@@ -65,5 +65,8 @@ The configuration covers the following security-relevant activities and more.
 - Configuration Monitoring: Changes to the active Sysmon configuration.
 
 
+### Service Verification
+
+
 
 
