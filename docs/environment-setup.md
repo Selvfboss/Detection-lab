@@ -74,6 +74,8 @@ The configuration covers the following security-relevant activities and more.
 [Scope](https://github.com/user-attachments/assets/551f2831-e923-48c6-a34b-bb8c29514f7b)
 
 <img width="1372" height="457" alt="image" src="https://github.com/user-attachments/assets/c399f636-a392-4d53-a1ed-f73a74c5c16e" />
+<img width="1360" height="442" alt="image" src="https://github.com/user-attachments/assets/a3e8b977-df0e-486c-8baf-fa698c996fa4" />
+
 
 
 
