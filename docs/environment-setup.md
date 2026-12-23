@@ -1,10 +1,10 @@
-### 1. Introduction
+## 1. Introduction
 This document outlines the installation and configuration of the software components used in the SOC Detection Engineering Lab.
 It covers the deployment of Splunk Enterprise on the Ubuntu Server and the configuration of endpoint monitoring and log forwarding on the Windows machine.
 
 
 
-## Splunk Enterprise Installation
+## 2. Splunk Enterprise Installation
 
 ### 2.1 Installation Overview
 
@@ -33,6 +33,37 @@ This verified that the Splunk web service was reachable over the configured virt
 [splunk web-interface](https://github.com/user-attachments/assets/b6aabdcf-bd69-474c-8cab-97784b82db60)
 
 
-## Sysmon Installation
+## 3. Sysmon Installation and Configuration
+
+### 3.1 Installation Overview
+Microsoft Sysmon (System Monitor) was installed on the Windows 11 endpoint to provide detailed monitoring of system activity.
+
+**Installation details**
+- Sysmon version : 15.22
+- Source : Microsoft Sysinternals
+
+### 3.2 Configuration
+Sysmon was configured using the sysmonconfig-export.xml configuration file obtained from the https://github.com/SwiftOnSecurity/sysmon-config/tree/master.
+The configuration provides security-focused event monitoring by defining which system activities should be logged and which routine activities should be excluded to reduce unnecessary event generation.
+
+Monitoring Scope
+
+The configuration covers the following security-relevant activities and more.
+
+- Process Monitoring: Process creation and termination, including command-line arguments and parent process information.
+
+- Network Monitoring: Selected outbound and inbound network connection activity initiated by processes.
+
+- File System Monitoring: File creation, changes to file creation timestamps and NTFS alternate data stream creation.
+
+- Registry Monitoring: Registry key creation, deletion, modification and renaming.
+
+- Process Interaction: Inter-process access and remote thread creation, which may provide evidence of process injection.
+
+- DNS Monitoring: DNS queries initiated by processes, subject to configured exclusions.
+
+- Configuration Monitoring: Changes to the active Sysmon configuration.
+
+
 
 
