@@ -77,6 +77,17 @@ The configuration covers the following security-relevant activities and more.
 <img width="1360" height="442" alt="image" src="https://github.com/user-attachments/assets/a3e8b977-df0e-486c-8baf-fa698c996fa4" />
 
 
+## Splunk Universal Forwarder Installation and Configuration
+
+### Installation Overview
+Purpose of the universal forwarder is to send endpoint logs to the splunk server hosted on the ubuntu vm. The forwarder serves as the data collection component of the lab, enabling Windows event logs and Sysmon telemetry to be sent to Splunk Enterprise for centralised monitoring and analysis.
+
+- Verion: 10.9.0.3
+- Installation method: Via .msi installer
+- Configuration Directory: etc\system\local\
+
+**Verification:**<img width="982" height="191" alt="forwarder version and status" src="https://github.com/user-attachments/assets/51bfcbc7-c0a7-4f06-b351-c49d5d39ef63" />
+
 
 
 
