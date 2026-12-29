@@ -86,7 +86,7 @@ Purpose of the universal forwarder is to send endpoint logs to the splunk server
 - Installation method: Via .msi installer
 - Configuration Directory: etc\system\local\
 
-**Verification:** [Installation Status](github.com/user-attachments/assets/9e043287-f01c-474c-b22b-da7cc1633ffc)
+**Verification:** [Installation Status](https://github.com/user-attachments/assets/9e043287-f01c-474c-b22b-da7cc1633ffc)
 
 ### **Monitored Event Channels**
 
