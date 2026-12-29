@@ -22,4 +22,6 @@
 <img width="487" height="656" alt="monitoring scope" src="https://github.com/user-attachments/assets/551f2831-e923-48c6-a34b-bb8c29514f7b" />
 <img width="782" height="687" alt="sysmon coverage" src="https://github.com/user-attachments/assets/a0ff5552-c2f0-43e6-a549-7d55d68a8555" />
 
+### Forwarder version and status
+<img width="982" height="191" alt="forwarder version and status" src="https://github.com/user-attachments/assets/9e043287-f01c-474c-b22b-da7cc1633ffc" />
 
