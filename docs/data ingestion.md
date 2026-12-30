@@ -8,7 +8,7 @@ Splunk Enterprise receives and indexes the forwarded events, making them availab
 ### Data Flow
 <img width="992" height="100" alt="dia" src="https://github.com/user-attachments/assets/0a6d60d2-c11b-4ae6-834a-285b53f7ea2a" />
 
-2. Configured Data Sources
+### 2. Configured Data Sources
  ### **Monitored Event Channels**
 
 | Event Channel                                       | What it Contains        | Why it matters |
@@ -22,11 +22,20 @@ NB: Config file (inputs.conf) contains the event chaneels collected by the forwa
 
 **Location**: Config folder of the repository
 
+### 3. Ingestion Verification
+To verify successful data ingestion, a search was performed in Splunk Enterprise to retrieve events from all available indexes within the last 24 hours and group them by sourcetype.
+The following SPL query was used:
+index=* earliest=-24h
+| stats count by sourcetype
+| sort -count
 
-The Splunk Universal Forwarder is configured to collect the following Windows event channels from the Windows 11 endpoint:
+Proof: <img width="1776" height="407" alt="image" src="https://github.com/user-attachments/assets/61c2823b-28b6-4df0-bc1e-bbcfc3e8298b" />
 
+This verification establishes that the data ingestion pipeline is operational and that the configured event sources are contributing data to Splunk for subsequent security analysis.
 
-## Troubleshooting Windows Event Log Collection
+**NB: The troubleshooting section had to be done before the ingestion was operational**
+
+### 4. Troubleshooting Windows Event Log Collection
 
 During the validation of Windows event log forwarding, it was discovered that Sysmon events/ windows system events were not appearing in the Splunk Enterprise endpoint index, 
 even though Sysmon was successfully generating events on the Windows endpoint.
