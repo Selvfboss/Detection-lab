@@ -7,7 +7,32 @@ even though Sysmon was successfully generating events on the Windows endpoint.
 
 An investigation of the Splunk Universal Forwarder logs revealed the following error:
 
-**Could not subscribe to Windows Event Log channel**
-**'Microsoft-Windows-Sysmon/Operational'**
+ ***Could not subscribe to Windows Event Log channel 'Microsoft-Windows-Sysmon/Operational' errorCode=5***
+Windows error code 5 indicates Access Denied.
 
-**errorCode=5**
+Proof: [Access Denied Error](https://github.com/user-attachments/assets/2a169ddb-1573-4299-9dae-560519c1a08a)
+
+Further investigation showed that the Splunk Universal Forwarder service was running under the virtual service account:
+NT SERVICE\SplunkForwarder
+
+The Sysmon event channel permissions did not explicitly grant this account access to read the channel.
+
+Troubleshooting and Resolution
+ - Inspected the Sysmon event channel permissions using: **wevtutil gl "Microsoft-Windows-Sysmon/Operational"**
+ - Identified that the channel permissions included the Event Log Readers group, but the Universal Forwarder service account was not a member.
+ - Added the Universal Forwarder service account to the local Event Log Readers group: **Add-LocalGroupMember -Group "Event Log Readers" -Member "NT SERVICE\SplunkForwarder"**
+   Proof :
+ - Verified group membership: **Get-LocalGroupMember -Group "Event Log Readers"**
+ - Restarted the Universal Forwarder service: **Restart-Service SplunkForwarder**
+ - Rechecked the forwarder's internal logs to confirm that the Sysmon subscription error was no longer occurring.
+
+Outcome
+The permission issue was resolved, and the Universal Forwarder successfully collected and forwarded the Windows event logs to Splunk Enterprise.
+The following event sources were subsequently confirmed to be arriving in the endpoint index:
+- Application
+- Security
+- System
+- Microsoft-Windows-Sysmon/Operational
+Proof:
+
+This resolved the missing Sysmon telemetry and completed the Windows event log collection setup.
