@@ -5,6 +5,14 @@ The Splunk Universal Forwarder, installed on the Windows machine, collects the c
 
 Splunk Enterprise receives and indexes the forwarded events, making them available for searching, monitoring and security analysis through the Splunk Search interface.
 
+### Data Flow
+<img width="992" height="100" alt="dia" src="https://github.com/user-attachments/assets/0a6d60d2-c11b-4ae6-834a-285b53f7ea2a" />
+
+2. Configured Data Sources
+
+The Splunk Universal Forwarder is configured to collect the following Windows event channels from the Windows 11 endpoint:
+
+
 ## Troubleshooting Windows Event Log Collection
 
 During the validation of Windows event log forwarding, it was discovered that Sysmon events/ windows system events were not appearing in the Splunk Enterprise endpoint index, 
@@ -49,3 +57,6 @@ This resolved the missing Sysmon telemetry and completed the Windows event log c
 
 ### Key Lesson
 A successful Universal Forwarder installation and an enabled input configuration do not guarantee successful event collection. The service account must also have the necessary permissions to access the Windows event channels being monitored.
+
+
+
