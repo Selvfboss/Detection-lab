@@ -1,3 +1,10 @@
+## 1. Data Ingestion Overview
+The data ingestion process in this lab begins on the Windows 11 virtual machine, where Sysmon monitors system activity and generates detailed event logs. Windows also maintains its own Application, Security and System event logs.
+
+The Splunk Universal Forwarder, installed on the Windows machine, collects the configured event channels and forwards the collected data to Splunk Enterprise running on the Ubuntu Server virtual machine.
+
+Splunk Enterprise receives and indexes the forwarded events, making them available for searching, monitoring and security analysis through the Splunk Search interface.
+
 ## Troubleshooting Windows Event Log Collection
 
 During the validation of Windows event log forwarding, it was discovered that Sysmon events/ windows system events were not appearing in the Splunk Enterprise endpoint index, 
