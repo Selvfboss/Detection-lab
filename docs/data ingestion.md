@@ -22,6 +22,7 @@ The Sysmon event channel permissions did not explicitly grant this account acces
  - Inspected the Sysmon event channel permissions using: **wevtutil gl "Microsoft-Windows-Sysmon/Operational"**
  - Identified that the channel permissions included the Event Log Readers group, but the Universal Forwarder service account was not a member.
  - Added the Universal Forwarder service account to the local Event Log Readers group: **Add-LocalGroupMember -Group "Event Log Readers" -Member "NT SERVICE\SplunkForwarder"**
+   
    Proof : [Service account membership](https://github.com/user-attachments/assets/d9c167ad-c095-42fb-b88b-c9b193937731)
  - Verified group membership: **Get-LocalGroupMember -Group "Event Log Readers"**
  - Restarted the Universal Forwarder service: **Restart-Service SplunkForwarder**
