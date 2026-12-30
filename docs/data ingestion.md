@@ -11,7 +11,7 @@ An investigation of the Splunk Universal Forwarder logs revealed the following e
 
 Windows error code 5 indicates Access Denied.
 
-Proof: [Access Denied Error](https://github.com/user-attachments/assets/2a169ddb-1573-4299-9dae-560519c1a08a)
+Proof: [Forwarder logs](https://github.com/user-attachments/assets/2a169ddb-1573-4299-9dae-560519c1a08a)
 
 Further investigation showed that the Splunk Universal Forwarder service was running under the virtual service account:
 NT SERVICE\SplunkForwarder
